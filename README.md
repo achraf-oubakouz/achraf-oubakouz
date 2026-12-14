@@ -4,7 +4,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=650&lines=Data+Engineering+%26+Artificial+Intelligence;Building+Data+Pipelines;Exploring+Big+Data+%26+Distributed+Systems;Turning+Data+into+Solutions)](https://git.io/typing-svg)
 
 ---
-
 ## About Me
 
 I'm an engineering student specializing in Artificial Intelligence
