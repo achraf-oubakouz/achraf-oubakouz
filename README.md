@@ -1,11 +1,11 @@
 
-# Hi there, I'm Achraf 👋
+# Hi there, I'm Achraf
 
 ### Data Engineering | Artificial Intelligence | Data Science
 
 ---
 
-## 🚀 About Me
+## About Me
 
 I'm an engineering student specializing in Artificial Intelligence
 and Data Science at EMSI, with a strong interest in Data Engineering.
@@ -18,7 +18,9 @@ and Data Science at EMSI, with a strong interest in Data Engineering.
 
 ---
 
-## 🛠️ Languages and Tools
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=650&lines=Data+Engineering+%26+Artificial+Intelligence;Building+Data+Pipelines;Exploring+Big+Data+%26+Distributed+Systems;Turning+Data+into+Solutions)](https://git.io/typing-svg)
+
+## Languages and Tools
 
 **Programming & Databases**
 
@@ -45,22 +47,16 @@ and Data Science at EMSI, with a strong interest in Data Engineering.
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=achraf-oubakouz&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=achraf-oubakouz&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 📂 Featured Projects
+## Featured Projects
 
 | Project | Description |
 |---------|-------------|
-| [DataLoom](https://github.com/achraf-oubakouz/DE-RAG) | Bilingual RAG assistant specialized in Data Engineering |
+| [Agentic-Graph-Vector-RAG](https://github.com/achraf-oubakouz/Agentic-Graph-Vector-RAG) | Intelligent research assistant combining knowledge graphs, vector search and reinforcement learning to deliver context-aware, source-grounded responses using Neo4j, FAISS and Q-learning.|
+| [AI-Powered Data Pipeline Monitoring](https://github.com/achraf-oubakouz/pipeline-monitor) | Real-time data pipeline monitoring system featuring automated anomaly detection, data quality checks and LLM-generated explanations, built with Apache Kafka, Airflow, PostgreSQL, FastAPI and Docker.|
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/achraf-oubakouz/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:achrafoubakouzL@gmail.com)
