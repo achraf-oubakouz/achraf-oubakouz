@@ -1,7 +1,7 @@
 
 # Hi there, I'm Achraf
 
-### Data Engineering | Artificial Intelligence | Data Science
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=650&lines=Data+Engineering+%26+Artificial+Intelligence;Building+Data+Pipelines;Exploring+Big+Data+%26+Distributed+Systems;Turning+Data+into+Solutions)](https://git.io/typing-svg)
 
 ---
 
@@ -17,8 +17,6 @@ and Data Science at EMSI, with a strong interest in Data Engineering.
 - Based in Casablanca, Morocco
 
 ---
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=650&lines=Data+Engineering+%26+Artificial+Intelligence;Building+Data+Pipelines;Exploring+Big+Data+%26+Distributed+Systems;Turning+Data+into+Solutions)](https://git.io/typing-svg)
 
 ## Languages and Tools
 
